@@ -1,5 +1,5 @@
 # ZEDRX-Game-Booster
-All-in-one Windows 10/11 gaming optimizer &amp; launcher with a dark slate UI, futuristic Cyber-Deck console mode, auto game cover fetcher, live OCR screen translator, auto save-game backups, FPS overlay, and network booster.
+All-in-one Windows 10/11 gaming optimizer &amp; launcher with a dark slate UI, futuristic Cyber-Deck console mode, auto game cover fetcher, live OCR screen translator, auto save-game backups, FPS overlay, and network booster and its Free 100%.
 ⚡ ZEDRX Game Booster — Complete Specifications & Features ⚡
 
 1. Visual Identity, Design (UI/UX) & System Integration:
@@ -7,6 +7,7 @@ All-in-one Windows 10/11 gaming optimizer &amp; launcher with a dark slate UI, f
 - Dynamic Multi-Language Support: Launches in English (LTR) by default with an instant one-click toggle in Settings to switch the entire interface and layout direction to Arabic (RTL).
 - Auto-Administrator Privileges: Automatically requests elevated privileges (requireAdministrator) upon startup for deep system resource management.
 - Dedicated Installer Pipeline: Packaged as a professional Windows setup installer (ZEDRX_Setup.exe) that installs the app cleanly and creates Desktop and Start Menu shortcuts.
+- Open Source
 
 2. Futuristic Console Mode (ZEDRX Cyber-Deck Mode):
 - Original Cyber-HUD Interface: Activated via a prominent top-bar button, transforming the app into a full-screen 3D floating glass experience completely distinct from traditional console UIs.
